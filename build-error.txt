@@ -1,0 +1,145 @@
+﻿
+> my-app@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.2 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : Error: Cannot 
+apply unknown utility 
+class `ios-shadow`
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (E  
+  rror: Cannot a...ss `   
+ ios-shadow`:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+    [2m[at 
+onInvalidCandidate (C:\Use
+rs\DEV\Desktop\masayaaaa\n
+ode_modules\tailwindcss\di
+st\lib.js:21:1511)][0m
+    [2m[at Ee (C:\Users\D
+EV\Desktop\masayaaaa\node_
+modules\tailwindcss\dist\l
+ib.js:16:36740)][0m
+    [2m[at C:\Users\DEV\D
+esktop\masayaaaa\node_modu
+les\tailwindcss\dist\lib.j
+s:21:355][0m
+    [2m[at _r (C:\Users\D
+EV\Desktop\masayaaaa\node_
+modules\tailwindcss\dist\l
+ib.js:3:1733)][0m
+    [2m[at I (C:\Users\DE
+V\Desktop\masayaaaa\node_m
+odules\tailwindcss\dist\li
+b.js:3:1377)][0m
+    [2m[at Te (C:\Users\D
+EV\Desktop\masayaaaa\node_
+modules\tailwindcss\dist\l
+ib.js:21:172)][0m
+    [2m[at mn (C:\Users\D
+EV\Desktop\masayaaaa\node_
+modules\tailwindcss\dist\l
+ib.js:38:294)][0m
+    [2m[at async gn (C:\U
+sers\DEV\Desktop\masayaaaa
+\node_modules\tailwindcss\
+dist\lib.js:38:631)][0m
+    [2m[at async Xr (C:\U
+sers\DEV\Desktop\masayaaaa
+\node_modules\@tailwindcss
+\node\dist\index.js:10:341
+6)][0m
+    [2m[at async N (C:\Us
+ers\DEV\Desktop\masayaaaa\
+node_modules\@tailwindcss\
+postcss\dist\index.js:10:3
+979)][0m
+
+> Build error occurred
+Error: Turbopack build 
+failed with 1 errors:
+./src/app/globals.css
+Error evaluating Node.js 
+code
+CssSyntaxError: 
+tailwindcss: C:\Users\DEV\
+Desktop\masayaaaa\src\app\
+globals.css:1:1: Cannot 
+apply unknown utility 
+class `ios-shadow`
+    at Input.error (node_m
+odules/postcss/lib/input.j
+s:135:16) [C:\Users\DEV\De
+sktop\masayaaaa\.next\buil
+d\chunks\node_modules_13sb
+.px._.js:4652:22]
+    at error (node_modules
+/postcss/lib/node.js:146:3
+2) [C:\Users\DEV\Desktop\m
+asayaaaa\.next\build\chunk
+s\node_modules_13sb.px._.j
+s:928:38]
+    [at Object.Once (C:\Us
+ers\DEV\Desktop\masayaaaa\
+node_modules\@tailwindcss\
+postcss\dist\index.js:10:6
+913)]
+    at async 
+LazyResult.runAsync (node_
+modules/postcss/lib/lazy-r
+esult.js:293:11) [C:\Users
+\DEV\Desktop\masayaaaa\.ne
+xt\build\chunks\node_modul
+es_13sb.px._.js:6215:21]
+    at async transform (tu
+rbopack:///[turbopack-node
+]/transforms/postcss.ts:70
+:34) [C:\Users\DEV\Desktop
+\masayaaaa\.next\build\chu
+nks\[root-of-the-server]__
+0d-m0h0._.js:146:36]
+    at async run (turbopac
+k:///[turbopack-node]/chil
+d_process/evaluate.ts:89:2
+3) [C:\Users\DEV\Desktop\m
+asayaaaa\.next\build\chunk
+s\[root-of-the-server]__0u
+bbtyl._.js:443:31]
+
+Import trace:
+  Client Component 
+Browser:
+    ./src/app/globals.css 
+[Client Component Browser]
+    ./src/app/layout.tsx 
+[Server Component]
+
+
+    at async transform (tu
+rbopack:///[turbopack-node
+]/transforms/postcss.ts:70
+:34) [C:\Users\DEV\Desktop
+\masayaaaa\.next\build\chu
+nks\[root-of-the-server]__
+0d-m0h0._.js:146:36])
+    at async run (turbopac
+k:///[turbopack-node]/chil
+d_process/evaluate.ts:89:2
+3) [C:\Users\DEV\Desktop\m
+asayaaaa\.next\build\chunk
+s\[root-of-the-server]__0u
+bbtyl._.js:443:31])
